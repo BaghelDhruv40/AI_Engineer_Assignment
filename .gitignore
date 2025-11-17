@@ -1,3 +1,8 @@
-.venv/
-task_1_input/
-task_2_input/
+.venv
+.env
+task_1_input
+task_2_input
+task_1_output
+task_2_output
+task_3_input
+task_3_output
