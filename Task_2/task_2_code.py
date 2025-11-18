@@ -21,7 +21,7 @@ OUTPUT_DIR = "task_2_output"
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
 THRESH = 30           # intensity difference threshold
-MIN_AREA = 400        # minimum contour area to consider (tweakable)
+MIN_AREA = 400        # minimum contour area to consider
 KERNEL_SIZE = (5,5)
 
 def safe_read(path):
